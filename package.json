@@ -1,15 +1,21 @@
 {
-  "name": "server",
+  "name": "helpdesk-backend",
   "version": "1.0.0",
+  "type": "module",
   "main": "index.js",
+  "description": "Backend server for HelpDesk platform",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
     "dev": "nodemon index.js"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "helpdesk",
+    "backend",
+    "express",
+    "nodejs"
+  ],
+  "author": "Niteesh Dunna",
   "license": "ISC",
-  "description": "",
   "dependencies": {
     "bcryptjs": "^3.0.2",
     "cors": "^2.8.5",
